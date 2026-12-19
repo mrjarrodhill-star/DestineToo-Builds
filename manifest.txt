@@ -1,13 +1,13 @@
-version 2026-12-20 07:59
-notes Fixed: reload animations are back, and the gun and hands no longer shake while aiming or riding.
+version 2026-12-20 08:42
+notes New Sparrow handling: it hovers on a spring and slams down after big drops, moves in every direction on WASD, turns with weight toward your camera (barely in the air), and banks into turns.\nDouble tap A or D to dodge. The chase camera lags behind, pulls back when you boost and shifts to the side in turns.
 F daf46573b5925d0fc77c260cc775300851dab8c6 667648 Destine Too.exe
 F f5c88e90d5b5c40bb64d4e1cb99c56a9830a7d00 1609648 UnityCrashHandler64.exe
 F 650fe38830a400c284693834d04e0d410e7ab267 35757992 UnityPlayer.dll
 F 3a0166a642e2ad153a4a226a1659d8db389bb7b3 4725304 D3D12/D3D12Core.dll
 F e78075c26df688eabc9fc9dc34744b9bebd93971 24 Destine Too_Data/app.info
-F 66d1559606f583d5742618175ebf6b30fbb8df8b 156 Destine Too_Data/boot.config
-F fd9fc91e20c8dbcb77ebaf3c5ff240fd1213e983 266852 Destine Too_Data/globalgamemanagers
-F 6d089026aae1ce2bd304cfa4a8d8fc0ad7954a86 1215768 Destine Too_Data/globalgamemanagers.assets
+F a450345fcad46762c529bf8ad8143843e22f3cb6 156 Destine Too_Data/boot.config
+F c4bae45b712200438c954a0952d2850d06016e41 266852 Destine Too_Data/globalgamemanagers
+F 5448bd9e9988a5a9f54e4fec6d027e5fc128d01f 1215768 Destine Too_Data/globalgamemanagers.assets
 F 4fb339660bbe017866ce96a94bad053df6e35319 6174944 Destine Too_Data/globalgamemanagers.assets.resS
 F 59fb8659e56b24df0f6093c8526bb393eef378d8 2668 Destine Too_Data/level0
 F f0f846c8bd6f0efd6aeea41be0a1f8e27946152f 1491256 Destine Too_Data/resources.assets
@@ -16,7 +16,7 @@ F 4298a734f51864584f2823168e6b75d83de97303 11178 Destine Too_Data/RuntimeInitial
 F 8cacbd290eed10228806aea922d3d948a22e7d68 5264 Destine Too_Data/ScriptingAssemblies.json
 F a6e9bbff866fbca1fb2127699c96c541b8a50b99 8064 Destine Too_Data/sharedassets0.assets
 F 84d803ccf083a3b0ad883fbea814c2c1578d8d19 524288 Destine Too_Data/sharedassets0.assets.resS
-F 43b7edcf5cd8234423d163a93b2f97f3628f500c 934400 Destine Too_Data/Managed/Assembly-CSharp.dll
+F e3cb6f7e0b9bafd35e028ccae42feddc4959824f 935936 Destine Too_Data/Managed/Assembly-CSharp.dll
 F 64ff94a52517dd7b50f70796b6effc268e929aa7 241152 Destine Too_Data/Managed/Mono.Security.dll
 F 8258173a7ed16340dc03d995a3a406ca97139f06 4632064 Destine Too_Data/Managed/mscorlib.dll
 F 12f381af5ae561426a0fbd38fdbc6af400b1fab9 90112 Destine Too_Data/Managed/netstandard.dll
