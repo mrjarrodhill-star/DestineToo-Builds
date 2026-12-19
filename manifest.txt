@@ -1,13 +1,13 @@
-version 2026-12-20 09:06
-notes Sparrow: much tighter grip, so it slides less and carries its speed through turns. Boost now kicks hard for the first moment, then settles.
+version 2026-12-20 09:22
+notes Sparrow: heavier and more controlled when turning at speed, and smoother on steep slopes. Your rider now turns, leans and pitches with it.\nPikes are bigger, heavier and only just slower than Sparrows. Their riders sit properly and fire bursts of electric bolts from the twin repeaters. A stolen Pike handles heavier too.
 F daf46573b5925d0fc77c260cc775300851dab8c6 667648 Destine Too.exe
 F f5c88e90d5b5c40bb64d4e1cb99c56a9830a7d00 1609648 UnityCrashHandler64.exe
 F 650fe38830a400c284693834d04e0d410e7ab267 35757992 UnityPlayer.dll
 F 3a0166a642e2ad153a4a226a1659d8db389bb7b3 4725304 D3D12/D3D12Core.dll
 F e78075c26df688eabc9fc9dc34744b9bebd93971 24 Destine Too_Data/app.info
-F 07d7f5e47c55cbc17b8bb353a7d03a1306b4a75e 156 Destine Too_Data/boot.config
-F ee2bae4d4c446aefddeca5529050e94de8aa31b8 266852 Destine Too_Data/globalgamemanagers
-F 48b92fbb27b9ee3ef52e1d46af09865c55e72173 1215768 Destine Too_Data/globalgamemanagers.assets
+F 99cecd130311115e39afd57e8dde1f0b32d6b091 156 Destine Too_Data/boot.config
+F a70791c12f2f2e1269125ca70aa2020cf6ffd9dd 266852 Destine Too_Data/globalgamemanagers
+F 40781af5f53a9a397dd2fa4ba29727e6e062b0b7 1215768 Destine Too_Data/globalgamemanagers.assets
 F 4fb339660bbe017866ce96a94bad053df6e35319 6174944 Destine Too_Data/globalgamemanagers.assets.resS
 F 59fb8659e56b24df0f6093c8526bb393eef378d8 2668 Destine Too_Data/level0
 F f0f846c8bd6f0efd6aeea41be0a1f8e27946152f 1491256 Destine Too_Data/resources.assets
@@ -16,7 +16,7 @@ F 4298a734f51864584f2823168e6b75d83de97303 11178 Destine Too_Data/RuntimeInitial
 F 8cacbd290eed10228806aea922d3d948a22e7d68 5264 Destine Too_Data/ScriptingAssemblies.json
 F a6e9bbff866fbca1fb2127699c96c541b8a50b99 8064 Destine Too_Data/sharedassets0.assets
 F 84d803ccf083a3b0ad883fbea814c2c1578d8d19 524288 Destine Too_Data/sharedassets0.assets.resS
-F 1b95f6e2c95920abde2b280f35c7c5f1339036a8 936448 Destine Too_Data/Managed/Assembly-CSharp.dll
+F dba1c2884e5ef289199af61e0f895d4c36c47d25 937984 Destine Too_Data/Managed/Assembly-CSharp.dll
 F 64ff94a52517dd7b50f70796b6effc268e929aa7 241152 Destine Too_Data/Managed/Mono.Security.dll
 F 8258173a7ed16340dc03d995a3a406ca97139f06 4632064 Destine Too_Data/Managed/mscorlib.dll
 F 12f381af5ae561426a0fbd38fdbc6af400b1fab9 90112 Destine Too_Data/Managed/netstandard.dll
