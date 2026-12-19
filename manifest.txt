@@ -1,22 +1,22 @@
-version 2026-12-19 16:34
-notes Cinder rebuilt: cliffs that drop 340 m into a dust basin full of giant ruins, a new sky with storms and day/night.\nNew: Meridian Foundry (climbable halls, tower, sky bridge, tram), caves with caches, the Undercroft, the Ember Vault door, outposts, guarded rare chests.\nLiving world: the Leviathan flyover, dreadnought public events, Reaver skimmer patrols you can steal, other guardians, Warden bay.\nBig frame-rate fix when lots of enemies are around.
+version 2026-12-19 18:49
+notes Cinder is about 2.5x bigger: the Sinkhole (a collapsed city in a 560 m bowl), the Drowned Arcology (ruined towers you can climb through), the Ironwake (a crashed warship to fight through end to end) and the Deep Vein cave.\nRuins are mazes with broken floors and gaps to jump. Tougher Shadows wake in the dark when you go inside.\nEnemies now arrive: skiff drops, caves, patrols. Paths between areas are mostly safe.\nHoverbike handles like a Sparrow, with boost flames and ramming. Fall damage. Death camera shows who killed you.\nThe Leviathan warps in and sweeps low. Enemies take a moment to react. Landing zones you can fast travel to.
 F daf46573b5925d0fc77c260cc775300851dab8c6 667648 Destine Too.exe
 F f5c88e90d5b5c40bb64d4e1cb99c56a9830a7d00 1609648 UnityCrashHandler64.exe
 F 650fe38830a400c284693834d04e0d410e7ab267 35757992 UnityPlayer.dll
 F 3a0166a642e2ad153a4a226a1659d8db389bb7b3 4725304 D3D12/D3D12Core.dll
 F e78075c26df688eabc9fc9dc34744b9bebd93971 24 Destine Too_Data/app.info
-F 0207cf92fee6aba0090b83a0871a74b1d5a81930 156 Destine Too_Data/boot.config
-F ca5c72e3c073b1583898e5b38cf4f3f562d09ec0 266740 Destine Too_Data/globalgamemanagers
-F 8022ec333af0ec3063fe08c5136a31091e313a65 1175352 Destine Too_Data/globalgamemanagers.assets
+F 8b6dc980155d6e8a81601f3cc555373f771e889e 156 Destine Too_Data/boot.config
+F fd9fc91e20c8dbcb77ebaf3c5ff240fd1213e983 266852 Destine Too_Data/globalgamemanagers
+F 6d089026aae1ce2bd304cfa4a8d8fc0ad7954a86 1215768 Destine Too_Data/globalgamemanagers.assets
 F 4fb339660bbe017866ce96a94bad053df6e35319 6174944 Destine Too_Data/globalgamemanagers.assets.resS
-F b580e77f71256d76ba52878c93b1dfff2950f1ab 2668 Destine Too_Data/level0
-F 44160f7d94b90e6ecc4a85fbe71d0560a86a8f8c 722760 Destine Too_Data/resources.assets
+F 59fb8659e56b24df0f6093c8526bb393eef378d8 2668 Destine Too_Data/level0
+F f0f846c8bd6f0efd6aeea41be0a1f8e27946152f 1491256 Destine Too_Data/resources.assets
 F d3ee7a422982978fc9305bbe9498ad7c2a1264ee 7232 Destine Too_Data/resources.assets.resS
 F 4298a734f51864584f2823168e6b75d83de97303 11178 Destine Too_Data/RuntimeInitializeOnLoads.json
 F 8cacbd290eed10228806aea922d3d948a22e7d68 5264 Destine Too_Data/ScriptingAssemblies.json
-F aa212380b173414159a2045018cbb19573076f3c 8064 Destine Too_Data/sharedassets0.assets
+F a6e9bbff866fbca1fb2127699c96c541b8a50b99 8064 Destine Too_Data/sharedassets0.assets
 F 84d803ccf083a3b0ad883fbea814c2c1578d8d19 524288 Destine Too_Data/sharedassets0.assets.resS
-F d297f1d609bebea5a7cb5ed38ddc0728fdd90064 894976 Destine Too_Data/Managed/Assembly-CSharp.dll
+F f6a06da8d03ec8091ed0ccff3026ced054cc5987 928768 Destine Too_Data/Managed/Assembly-CSharp.dll
 F 64ff94a52517dd7b50f70796b6effc268e929aa7 241152 Destine Too_Data/Managed/Mono.Security.dll
 F 8258173a7ed16340dc03d995a3a406ca97139f06 4632064 Destine Too_Data/Managed/mscorlib.dll
 F 12f381af5ae561426a0fbd38fdbc6af400b1fab9 90112 Destine Too_Data/Managed/netstandard.dll
@@ -176,7 +176,7 @@ F 9508dd8d05ae3efe8951cfc6e6691e19edaf35c3 26544 Destine Too_Data/Managed/UnityE
 F e8fa9413f9c49c9a0df0ec9e67becf21676ebed2 87976 Destine Too_Data/Managed/UnityEngine.XRModule.dll
 F 688d2adc9695dd90c38519a7a167979ff4ad1786 248320 Destine Too_Data/Managed/websocket-sharp.dll
 F cef16abe97e66330ea1639fa17f1067d0a01d609 5883780 Destine Too_Data/Resources/unity default resources
-F 7d3b5665ae004d782a0cb854bec442c767b93f90 405084 Destine Too_Data/Resources/unity_builtin_extra
+F a8a7b9fe818a7904bfa79ea4329801cea3c8bbde 416140 Destine Too_Data/Resources/unity_builtin_extra
 F 1999b6cb08f575a00d213d2e3257bc72379f9d5d 2733 Destine Too_Data/StreamingAssets/UnityServicesProjectConfiguration.json
 F c3978c844bcce10b19dad9b3eb938175e4c0c8f3 7828912 MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll
 F bff0e639fc5770742a31580250a2921ecd0a6c3d 611248 MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll
