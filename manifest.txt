@@ -1,11 +1,11 @@
-version 2026-12-19 14:12
-notes Launcher now runs in the background (tray icon by the clock).\nGames update themselves automatically.
+version 2026-12-19 15:03
+notes New launcher look, resizeable window and a friends list.\nLauncher stays open while you play and updates itself automatically.
 F daf46573b5925d0fc77c260cc775300851dab8c6 667648 Destine Too.exe
 F f5c88e90d5b5c40bb64d4e1cb99c56a9830a7d00 1609648 UnityCrashHandler64.exe
 F 650fe38830a400c284693834d04e0d410e7ab267 35757992 UnityPlayer.dll
 F 3a0166a642e2ad153a4a226a1659d8db389bb7b3 4725304 D3D12/D3D12Core.dll
 F e78075c26df688eabc9fc9dc34744b9bebd93971 24 Destine Too_Data/app.info
-F 4bb678d7e0dee5b5fc15d4d9bf99fb587f59e0fc 156 Destine Too_Data/boot.config
+F 311ff208419f5b7e50d41180c2d188aa1b6070cf 156 Destine Too_Data/boot.config
 F bc35d3f38877549b7327fe3c18e88abb68d7c0bc 266596 Destine Too_Data/globalgamemanagers
 F 6871a5188925c19b37d6c5fe5cbc78f70f12ce01 1175256 Destine Too_Data/globalgamemanagers.assets
 F 4fb339660bbe017866ce96a94bad053df6e35319 6174944 Destine Too_Data/globalgamemanagers.assets.resS
@@ -16,7 +16,7 @@ F 4298a734f51864584f2823168e6b75d83de97303 11178 Destine Too_Data/RuntimeInitial
 F 8cacbd290eed10228806aea922d3d948a22e7d68 5264 Destine Too_Data/ScriptingAssemblies.json
 F b8ea65b0106f09346b856c09e76424c3be1e63f6 8064 Destine Too_Data/sharedassets0.assets
 F 84d803ccf083a3b0ad883fbea814c2c1578d8d19 524288 Destine Too_Data/sharedassets0.assets.resS
-F 5c25081696ef21306967be4a7c8fa5404c1f09ee 840192 Destine Too_Data/Managed/Assembly-CSharp.dll
+F e4c075485e9bc62301647d0889131b1b4a45c0fe 840192 Destine Too_Data/Managed/Assembly-CSharp.dll
 F 64ff94a52517dd7b50f70796b6effc268e929aa7 241152 Destine Too_Data/Managed/Mono.Security.dll
 F 8258173a7ed16340dc03d995a3a406ca97139f06 4632064 Destine Too_Data/Managed/mscorlib.dll
 F 12f381af5ae561426a0fbd38fdbc6af400b1fab9 90112 Destine Too_Data/Managed/netstandard.dll
