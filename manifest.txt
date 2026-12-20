@@ -1,22 +1,22 @@
-version 2026-12-20 18:12
-notes New Sparrow model in the classic Guardian style: long black twin prongs, a white fairing, a console to hold, a kneeling seat, a raised rear cowl, twin engines and foot plates on the tail, where your rider now puts their feet.\nYou can now shoot your own Sparrow while nobody is on it.
+version 2026-12-20 18:57
+notes Sparrows: RMB is now boost. Your rider no longer bobs as if walking. Summoning digitises the Sparrow in as you hop onto it. Jump off at speed and it keeps sliding until it stops.\nYou can summon and board Sparrows while a ship flies overhead again.\nEvery Sparrow now has stats: speed, boost, durability and perks. Point at one in Appearance to see its card, or right click it (or click your equipped one) to inspect it.
 F daf46573b5925d0fc77c260cc775300851dab8c6 667648 Destine Too.exe
 F f5c88e90d5b5c40bb64d4e1cb99c56a9830a7d00 1609648 UnityCrashHandler64.exe
 F 650fe38830a400c284693834d04e0d410e7ab267 35757992 UnityPlayer.dll
 F 3a0166a642e2ad153a4a226a1659d8db389bb7b3 4725304 D3D12/D3D12Core.dll
 F e78075c26df688eabc9fc9dc34744b9bebd93971 24 Destine Too_Data/app.info
-F 754d878f86fe446fe1fbee09f859c4c7ce4ff768 156 Destine Too_Data/boot.config
-F 9ca528de60b06e2c079b9c33e0c19d9b3e01236a 266884 Destine Too_Data/globalgamemanagers
-F c54ffc46fbd4c8c67ec8963d39927572da928f61 1215864 Destine Too_Data/globalgamemanagers.assets
+F a207c2ce8f914c9930cf79dfefdd108becc13932 156 Destine Too_Data/boot.config
+F a31f4e1fe067618fcf8758525cb4923880ebd1ac 266932 Destine Too_Data/globalgamemanagers
+F fc8e194f494c8fae1ea72882c45ee0d1b9034d77 1215992 Destine Too_Data/globalgamemanagers.assets
 F 4fb339660bbe017866ce96a94bad053df6e35319 6174944 Destine Too_Data/globalgamemanagers.assets.resS
-F 6cdb704d8fed3f96a48b10eb1bb7f853f9e97947 2668 Destine Too_Data/level0
-F 29da901bdcbdc8949201213ec226d78aaa3608de 1491256 Destine Too_Data/resources.assets
+F 1eba0cd67efc7a699ee891d7a05b26b8d066e8b4 2668 Destine Too_Data/level0
+F b732eeb48c9f1ae654a701942f79a30be41e3d2a 1491256 Destine Too_Data/resources.assets
 F d3ee7a422982978fc9305bbe9498ad7c2a1264ee 7232 Destine Too_Data/resources.assets.resS
 F 4298a734f51864584f2823168e6b75d83de97303 11178 Destine Too_Data/RuntimeInitializeOnLoads.json
 F 8cacbd290eed10228806aea922d3d948a22e7d68 5264 Destine Too_Data/ScriptingAssemblies.json
-F 2a944af6b4fcf06a0854fa8f40f3a2afa0dbafea 8064 Destine Too_Data/sharedassets0.assets
+F dbdec34c433addd4f185b4f57ad04aabbe2e7840 8064 Destine Too_Data/sharedassets0.assets
 F 84d803ccf083a3b0ad883fbea814c2c1578d8d19 524288 Destine Too_Data/sharedassets0.assets.resS
-F 4ced36ddf1b85a20fc0aa1262e6eadbac1b1bfdb 948736 Destine Too_Data/Managed/Assembly-CSharp.dll
+F d4607c817b2fcc264c881c6d1e8dd1eb1482a659 960000 Destine Too_Data/Managed/Assembly-CSharp.dll
 F 64ff94a52517dd7b50f70796b6effc268e929aa7 241152 Destine Too_Data/Managed/Mono.Security.dll
 F 8258173a7ed16340dc03d995a3a406ca97139f06 4632064 Destine Too_Data/Managed/mscorlib.dll
 F 12f381af5ae561426a0fbd38fdbc6af400b1fab9 90112 Destine Too_Data/Managed/netstandard.dll
