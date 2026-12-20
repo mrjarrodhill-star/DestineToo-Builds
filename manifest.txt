@@ -1,22 +1,22 @@
-version 2026-12-20 17:40
-notes Sparrow: hold B for a second to summon it and you hop straight on. Tap B to hop off; it stays where you leave it, and tap B beside it to get back on.\nIt now takes damage: it starts smoking, then catches fire, then explodes. That throws you off and hurts you, and you have to wait 10 seconds to summon it again, even if it blew up while you were off it.
+version 2026-12-20 18:02
+notes Hopping off a Sparrow or Pike steps you off to the side, and it sinks down onto the ground. While nobody is on it, anyone can shoot it, even you.\nKill a Pike rider and the Pike becomes an open vehicle: tap B beside it to get on or off as often as you like. Hold fire while riding a Pike to use its twin repeaters.\nPike bolts now actually fly at you, and riders shoot back when you hit them.
 F daf46573b5925d0fc77c260cc775300851dab8c6 667648 Destine Too.exe
 F f5c88e90d5b5c40bb64d4e1cb99c56a9830a7d00 1609648 UnityCrashHandler64.exe
 F 650fe38830a400c284693834d04e0d410e7ab267 35757992 UnityPlayer.dll
 F 3a0166a642e2ad153a4a226a1659d8db389bb7b3 4725304 D3D12/D3D12Core.dll
 F e78075c26df688eabc9fc9dc34744b9bebd93971 24 Destine Too_Data/app.info
-F 2efdca030aa4c25a9b3186160beff06d9dd78132 156 Destine Too_Data/boot.config
-F 011e4b8d9c1f599ac99ce9c7099033e540a1f686 266852 Destine Too_Data/globalgamemanagers
-F 516b4dd3c2943124bc0cd6162879a5a6db9328ee 1215768 Destine Too_Data/globalgamemanagers.assets
+F 9600cd3a8ba6b8d266ffbc4caa3218b827dee888 156 Destine Too_Data/boot.config
+F 9ca528de60b06e2c079b9c33e0c19d9b3e01236a 266884 Destine Too_Data/globalgamemanagers
+F c54ffc46fbd4c8c67ec8963d39927572da928f61 1215864 Destine Too_Data/globalgamemanagers.assets
 F 4fb339660bbe017866ce96a94bad053df6e35319 6174944 Destine Too_Data/globalgamemanagers.assets.resS
-F 59fb8659e56b24df0f6093c8526bb393eef378d8 2668 Destine Too_Data/level0
-F f0f846c8bd6f0efd6aeea41be0a1f8e27946152f 1491256 Destine Too_Data/resources.assets
+F 6cdb704d8fed3f96a48b10eb1bb7f853f9e97947 2668 Destine Too_Data/level0
+F 29da901bdcbdc8949201213ec226d78aaa3608de 1491256 Destine Too_Data/resources.assets
 F d3ee7a422982978fc9305bbe9498ad7c2a1264ee 7232 Destine Too_Data/resources.assets.resS
 F 4298a734f51864584f2823168e6b75d83de97303 11178 Destine Too_Data/RuntimeInitializeOnLoads.json
 F 8cacbd290eed10228806aea922d3d948a22e7d68 5264 Destine Too_Data/ScriptingAssemblies.json
-F a6e9bbff866fbca1fb2127699c96c541b8a50b99 8064 Destine Too_Data/sharedassets0.assets
+F 2a944af6b4fcf06a0854fa8f40f3a2afa0dbafea 8064 Destine Too_Data/sharedassets0.assets
 F 84d803ccf083a3b0ad883fbea814c2c1578d8d19 524288 Destine Too_Data/sharedassets0.assets.resS
-F 968f1dbf7f7ce362704c94eed6f4af684ef0d06b 941056 Destine Too_Data/Managed/Assembly-CSharp.dll
+F 9120c4176857e4322c91c2830f9cd75f7de572b5 944640 Destine Too_Data/Managed/Assembly-CSharp.dll
 F 64ff94a52517dd7b50f70796b6effc268e929aa7 241152 Destine Too_Data/Managed/Mono.Security.dll
 F 8258173a7ed16340dc03d995a3a406ca97139f06 4632064 Destine Too_Data/Managed/mscorlib.dll
 F 12f381af5ae561426a0fbd38fdbc6af400b1fab9 90112 Destine Too_Data/Managed/netstandard.dll
