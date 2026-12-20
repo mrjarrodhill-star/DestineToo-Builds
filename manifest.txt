@@ -1,13 +1,13 @@
-version 2026-12-20 19:14
-notes Sparrow: you can summon it while running, jumping or falling, and you keep your momentum. Holding boost now drives you forward even without W.
+version 2026-12-20 19:32
+notes Sparrow: it now rides straight up steep hills and over sloped rocks instead of crawling or sticking. The dodge is a smooth, slightly stronger slide with a lean.
 F daf46573b5925d0fc77c260cc775300851dab8c6 667648 Destine Too.exe
 F f5c88e90d5b5c40bb64d4e1cb99c56a9830a7d00 1609648 UnityCrashHandler64.exe
 F 650fe38830a400c284693834d04e0d410e7ab267 35757992 UnityPlayer.dll
 F 3a0166a642e2ad153a4a226a1659d8db389bb7b3 4725304 D3D12/D3D12Core.dll
 F e78075c26df688eabc9fc9dc34744b9bebd93971 24 Destine Too_Data/app.info
-F 085930d6921efa085bf01ec3e557a16c08a07f88 156 Destine Too_Data/boot.config
-F a31f4e1fe067618fcf8758525cb4923880ebd1ac 266932 Destine Too_Data/globalgamemanagers
-F fc8e194f494c8fae1ea72882c45ee0d1b9034d77 1215992 Destine Too_Data/globalgamemanagers.assets
+F 633f15b9621fcc7aa51fabef2c7676927920b949 156 Destine Too_Data/boot.config
+F 3b9b789591012471a65ae0080c099dea9733aaef 266932 Destine Too_Data/globalgamemanagers
+F b5c5694b975e46334f4e7f262fe0a3f700dd671b 1215992 Destine Too_Data/globalgamemanagers.assets
 F 4fb339660bbe017866ce96a94bad053df6e35319 6174944 Destine Too_Data/globalgamemanagers.assets.resS
 F 1eba0cd67efc7a699ee891d7a05b26b8d066e8b4 2668 Destine Too_Data/level0
 F b732eeb48c9f1ae654a701942f79a30be41e3d2a 1491256 Destine Too_Data/resources.assets
@@ -16,7 +16,7 @@ F 4298a734f51864584f2823168e6b75d83de97303 11178 Destine Too_Data/RuntimeInitial
 F 8cacbd290eed10228806aea922d3d948a22e7d68 5264 Destine Too_Data/ScriptingAssemblies.json
 F dbdec34c433addd4f185b4f57ad04aabbe2e7840 8064 Destine Too_Data/sharedassets0.assets
 F 84d803ccf083a3b0ad883fbea814c2c1578d8d19 524288 Destine Too_Data/sharedassets0.assets.resS
-F f8ec033ce276690fe443717ed747b07b65168487 960000 Destine Too_Data/Managed/Assembly-CSharp.dll
+F c7a629a3dcdf054c5c7c702bcea23ceced9577b7 960512 Destine Too_Data/Managed/Assembly-CSharp.dll
 F 64ff94a52517dd7b50f70796b6effc268e929aa7 241152 Destine Too_Data/Managed/Mono.Security.dll
 F 8258173a7ed16340dc03d995a3a406ca97139f06 4632064 Destine Too_Data/Managed/mscorlib.dll
 F 12f381af5ae561426a0fbd38fdbc6af400b1fab9 90112 Destine Too_Data/Managed/netstandard.dll
