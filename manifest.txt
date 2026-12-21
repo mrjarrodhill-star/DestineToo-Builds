@@ -1,5 +1,5 @@
-version 2026-12-21 12:41
-notes Bug reporter: press F8 in game to send a bug with a screenshot.\nEsc always gets you a menu now, and holding Esc lets you quit from anywhere.\nNew pause menu QUIT GAME button.
+version 2026-12-21 12:59
+notes New build.
 F daf46573b5925d0fc77c260cc775300851dab8c6 667648 Destine Too.exe
 F f5c88e90d5b5c40bb64d4e1cb99c56a9830a7d00 1609648 UnityCrashHandler64.exe
 F 650fe38830a400c284693834d04e0d410e7ab267 35757992 UnityPlayer.dll
