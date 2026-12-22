@@ -1,22 +1,22 @@
-version 2026-12-21 12:59
-notes New build.
+version 2026-12-22 12:55
+notes Sparrow slows down quicker when you let off the throttle.\nLauncher: Skylark Dev Games now runs down the left side, and the art drifts slightly with your mouse.
 F daf46573b5925d0fc77c260cc775300851dab8c6 667648 Destine Too.exe
 F f5c88e90d5b5c40bb64d4e1cb99c56a9830a7d00 1609648 UnityCrashHandler64.exe
 F 650fe38830a400c284693834d04e0d410e7ab267 35757992 UnityPlayer.dll
 F 3a0166a642e2ad153a4a226a1659d8db389bb7b3 4725304 D3D12/D3D12Core.dll
 F e78075c26df688eabc9fc9dc34744b9bebd93971 24 Destine Too_Data/app.info
-F 0421ca733a0fc2a1726c68023ad3b8639a80c697 156 Destine Too_Data/boot.config
-F b8e4bd1196223b78e994bf92655fc501069fb31d 267380 Destine Too_Data/globalgamemanagers
-F c3773dd92b00f2df0dadfdf429d3041bb9ee177c 1217128 Destine Too_Data/globalgamemanagers.assets
+F 9f226ea5e77ef15fc235ebe0cef1dba980a960df 156 Destine Too_Data/boot.config
+F 78fc5e54cfcb676cda0cc2912c66a8e544bcf696 267476 Destine Too_Data/globalgamemanagers
+F 7ad425010ad3e068714f67b7702350ce480b9ed7 1217368 Destine Too_Data/globalgamemanagers.assets
 F 4fb339660bbe017866ce96a94bad053df6e35319 6174944 Destine Too_Data/globalgamemanagers.assets.resS
-F 7085899d2637aac1651993a16b1af69a1773f8b0 2668 Destine Too_Data/level0
-F ec9ff519b41fdc528ba674861a51df9ebef028f2 1491256 Destine Too_Data/resources.assets
+F 5c50bd358a10c9df21e4e9459c01e1705dc032f9 10372 Destine Too_Data/level0
+F a4cd472c5563a7c716aa9980d2364276c1fbae57 1491432 Destine Too_Data/resources.assets
 F d3ee7a422982978fc9305bbe9498ad7c2a1264ee 7232 Destine Too_Data/resources.assets.resS
 F 4298a734f51864584f2823168e6b75d83de97303 11178 Destine Too_Data/RuntimeInitializeOnLoads.json
 F 8cacbd290eed10228806aea922d3d948a22e7d68 5264 Destine Too_Data/ScriptingAssemblies.json
-F 1d185381baf031cd2ca58f86e3bd638241b8fe56 8064 Destine Too_Data/sharedassets0.assets
+F 56d81fbea9b7743c2c7cb2b7013014267d55662e 8064 Destine Too_Data/sharedassets0.assets
 F 84d803ccf083a3b0ad883fbea814c2c1578d8d19 524288 Destine Too_Data/sharedassets0.assets.resS
-F 60de85841ae9eeb1c78ea1ec29b901bd33460aea 1040896 Destine Too_Data/Managed/Assembly-CSharp.dll
+F 3a3293b9191791fc4c797ace3f9ee9f3afdd0bea 1042432 Destine Too_Data/Managed/Assembly-CSharp.dll
 F 64ff94a52517dd7b50f70796b6effc268e929aa7 241152 Destine Too_Data/Managed/Mono.Security.dll
 F 8258173a7ed16340dc03d995a3a406ca97139f06 4632064 Destine Too_Data/Managed/mscorlib.dll
 F 12f381af5ae561426a0fbd38fdbc6af400b1fab9 90112 Destine Too_Data/Managed/netstandard.dll
